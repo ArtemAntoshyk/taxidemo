@@ -1,0 +1,23 @@
+server:
+port: 8080
+
+
+spring:
+datasource:
+url: jdbc:postgresql://localhost:5432/taxi_db
+username: taxi
+password: taxi
+jpa:
+hibernate:
+ddl-auto: update
+show-sql: true
+activemq:
+broker-url: tcp://localhost:61616
+user: admin
+password: admin
+
+
+app:
+jms:
+queue: taxi.orders
+callback-queue: taxi.order-status
